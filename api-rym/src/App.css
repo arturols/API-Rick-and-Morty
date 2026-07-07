@@ -1,0 +1,50 @@
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.card{
+  background-color: #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(204, 0, 0, 0.1);
+  text-align: center;
+  padding-bottom: 10px;
+}
+
+.card_image-el {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.card_description-title{
+  margin: 10px 0 5px;
+}
+
+.card_description span{
+  color: #f1f1f1;
+  padding: 4px;
+  border-radius: 5px;
+  font-size: 12px;
+  margin: 5px;
+}
+
+.card-gender{
+  background-color: #f10ea6;
+}
+
+.card-status{
+  background-color: #07d834a3;
+}
+
+.card-species{
+  background-color: #6d0ef1;
+}
+
+.card-type{
+  background-color: #0e9ef1;
+}
+

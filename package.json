@@ -1,0 +1,9 @@
+{
+  "name": "rick-morty-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix api-rym run dev -- --host 0.0.0.0",
+    "build": "npm --prefix api-rym run build",
+    "preview": "npm --prefix api-rym run preview"
+  }
+}
